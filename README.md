@@ -1,0 +1,64 @@
+# Denis Graipel
+
+**Softwareentwickler für Legal Tech und KI.** Ich baue Software, die Gesetze liest, und Werkzeuge für kleine Teams, und betreibe sie selbst in Containern.
+
+Seit September 2025 bin ich Consultant Data & AI bei der bpc GmbH und entwickle dort Compliance-Tools, vom Frontend bis zur Datenbank. Mein Maßstab: Software, die man ohne Handbuch versteht.
+
+[LinkedIn](https://www.linkedin.com/in/denis-graipel/) · [npm](https://www.npmjs.com/~denis98) · [E-Mail](mailto:denis@graipel.de)
+
+## Private Projekte
+
+### ProjectFlow
+
+Schlankes, selbst hostbares Projektmanagement für kleine agile Teams: Board, Backlog, Wiki, Entscheidungen, Diskussionen, Zeiterfassung und Portfolio-Sicht in einem Tool. KI-Assistenten arbeiten per MCP mit.
+
+`React` `Express` `MongoDB` `Docker`
+
+<img src="assets/projectflow-board.jpg" width="100%" alt="ProjectFlow: Board eines Projekts mit Aufgaben in Statusspalten (Demodaten)">
+<img src="assets/projectflow-planning.jpg" width="49%" alt="ProjectFlow: Sprintplanung mit laufendem Sprint und Aufgabenliste">
+<img src="assets/projectflow-analytics.jpg" width="49%" alt="ProjectFlow: Analysen mit gefährdeten Meilensteinen und Prognose">
+<img src="assets/projectflow-item-detail.jpg" width="49%" alt="ProjectFlow: Aufgabe mit Abhängigkeiten, Abschlusskriterien und Kommentaren">
+<img src="assets/projectflow-knowledge.jpg" width="49%" alt="ProjectFlow: Wiki-Seite im Bereich Wissen">
+
+### LawGraph
+
+Liest Gesetze von gesetze-im-internet.de ein, rekonstruiert ihre Gliederung als Baum und macht sie durchsuchbar, mit LLM-gestützter Erkennung von Verweisen.
+
+`FastAPI` `React` `SQLite`
+
+<img src="assets/lawgraph.jpg" width="100%" alt="LawGraph: das Arbeitszeitgesetz als Gliederungsbaum mit Abschnitten, Paragraphen und Umgebungsgraph">
+<img src="assets/lawgraph-graph.jpg" width="49%" alt="LawGraph: 114 Gesetze und ihre Verweise untereinander als Graph">
+<img src="assets/lawgraph-auswertung.jpg" width="49%" alt="LawGraph: Auswertung der zentralen Normen nach PageRank und Verweisen">
+
+### Lizenzlotse
+
+Bewertet die Lizenzen aller npm-Abhängigkeiten im Kontext der tatsächlichen Nutzung. Dieselbe Lizenz ist für ein internes Tool harmlos und für SaaS ein Problem.
+
+`TypeScript` `React`
+
+<img src="assets/lizenzlotse-uebersicht.jpg" width="100%" alt="Lizenzlotse: Ergebnis mit zwei Lizenzkonflikten (Demodaten)">
+<img src="assets/lizenzlotse-nutzung.jpg" width="49%" alt="Lizenzlotse: Auswahl, wie die Software genutzt wird">
+<img src="assets/lizenzlotse-pakete.jpg" width="49%" alt="Lizenzlotse: Paketliste mit Lizenz und Bewertung">
+
+### KI-Gutachtenlöser
+
+LangGraph-Agent, der zivilrechtliche Fälle im Gutachtenstil löst, mit Evaluations-Framework, Run-Historie und LLM-as-a-Judge. Entstanden aus meiner Masterarbeit.
+
+`LangGraph` `Python`
+
+## Öffentliche Projekte
+
+| Projekt | Worum es geht | Technik |
+| :-- | :-- | :-- |
+| [**feedback-widget**](https://github.com/denis98/feedback-widget) ([npm](https://www.npmjs.com/package/@denis98/feedback-widget)) | Nutzer markieren einen Bereich der Seite und melden Fehler mit annotierbarem Screenshot. Zustellung per signiertem Webhook. | React, TypeScript |
+| [**LawRetriever**](https://github.com/denis98/LawRetriever) | RAG-Pipeline für deutsche Gesetze: XML-Import, Embeddings und Retriever für LangChain. | LangChain, ChromaDB |
+| [**LawMerger**](https://github.com/denis98/LawMerger) | Arbeitet Änderungsgesetze automatisch in den Gesetzestext ein, mit Vorher-Nachher-Vergleich. Beitrag zum Munich Hacking Legal 2025. | LangGraph, Streamlit |
+| [**n8n-nodes-projectflow**](https://github.com/denis98/n8n-nodes-projectflow) | n8n-Integration für ProjectFlow. | n8n |
+| [**cityParticipation**](https://github.com/denis98/cityParticipation) | Bürgerbeteiligung digital gedacht. Beitrag zum hackaTUM 2022, Challenge der Stadt München. | PHP, Laravel |
+
+## Kenntnisse
+
+- **KI & LLM:** LangGraph, LangChain, RAG, MCP, ChromaDB, LLM-Evaluation
+- **Frontend:** React, TypeScript, Vite, Tailwind, Astro
+- **Backend & Daten:** Node.js, Express, Python, FastAPI, MongoDB, SQLite
+- **Betrieb:** Docker Compose, Nginx, Caddy, MinIO, GitHub Actions, Playwright
