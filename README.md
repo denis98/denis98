@@ -8,7 +8,7 @@ Master of Science (TUM). Seit September 2025 bin ich Consultant Data & AI bei de
 
 ## Private Projekte
 
-### ProjectFlow
+### ProjectFlow (2026)
 
 Schlankes, selbst hostbares Projektmanagement für kleine agile Teams: Board, Backlog, Wiki, Entscheidungen, Diskussionen, Zeiterfassung und Portfolio-Sicht in einem Tool. KI-Assistenten arbeiten per MCP mit.
 
@@ -22,7 +22,7 @@ Schlankes, selbst hostbares Projektmanagement für kleine agile Teams: Board, Ba
 <img src="assets/projectflow-knowledge.jpg" width="49%" alt="ProjectFlow: Wiki-Seite im Bereich Wissen">
 </p>
 
-### LawGraph
+### LawGraph (2026)
 
 Liest Gesetze von gesetze-im-internet.de ein, rekonstruiert ihre Gliederung als Baum und macht sie durchsuchbar, mit LLM-gestützter Erkennung von Verweisen.
 
@@ -34,7 +34,7 @@ Liest Gesetze von gesetze-im-internet.de ein, rekonstruiert ihre Gliederung als 
 <img src="assets/lawgraph-auswertung.jpg" width="49%" alt="LawGraph: Auswertung der zentralen Normen nach PageRank und Verweisen">
 </p>
 
-### Lizenzlotse
+### Lizenzlotse (2026)
 
 Bewertet die Lizenzen aller npm-Abhängigkeiten im Kontext der tatsächlichen Nutzung. Dieselbe Lizenz ist für ein internes Tool harmlos und für SaaS ein Problem.
 
@@ -46,7 +46,7 @@ Bewertet die Lizenzen aller npm-Abhängigkeiten im Kontext der tatsächlichen Nu
 <img src="assets/lizenzlotse-pakete.jpg" width="49%" alt="Lizenzlotse: Paketliste mit Lizenz und Bewertung">
 </p>
 
-### KI-Gutachtenlöser
+### KI-Gutachtenlöser (2024–2025)
 
 LangGraph-Agent, der zivilrechtliche Fälle im Gutachtenstil löst, mit Evaluations-Framework, Run-Historie und LLM-as-a-Judge. Entstanden aus meiner Masterarbeit.
 
@@ -54,13 +54,14 @@ LangGraph-Agent, der zivilrechtliche Fälle im Gutachtenstil löst, mit Evaluati
 
 ## Öffentliche Projekte
 
-| Projekt | Worum es geht | Technik |
-| :-- | :-- | :-- |
-| [**feedback-widget**](https://github.com/denis98/feedback-widget) ([npm](https://www.npmjs.com/package/@denis98/feedback-widget)) | Nutzer markieren einen Bereich der Seite und melden Fehler mit annotierbarem Screenshot. Zustellung per signiertem Webhook. | React, TypeScript |
-| [**LawRetriever**](https://github.com/denis98/LawRetriever) | RAG-Pipeline für deutsche Gesetze: XML-Import, Embeddings und Retriever für LangChain. | LangChain, ChromaDB |
-| [**LawMerger**](https://github.com/denis98/LawMerger) | Arbeitet Änderungsgesetze automatisch in den Gesetzestext ein, mit Vorher-Nachher-Vergleich. Beitrag zum Munich Hacking Legal 2025. | LangGraph, Streamlit |
-| [**n8n-nodes-projectflow**](https://github.com/denis98/n8n-nodes-projectflow) | n8n-Integration für ProjectFlow. | n8n |
-| [**cityParticipation**](https://github.com/denis98/cityParticipation) | Bürgerbeteiligung digital gedacht. Beitrag zum hackaTUM 2022, Challenge der Stadt München. | PHP, Laravel |
+| Projekt | Jahr | Worum es geht | Technik |
+| :-- | :-- | :-- | :-- |
+| [**feedback-widget**](https://github.com/denis98/feedback-widget) ([npm](https://www.npmjs.com/package/@denis98/feedback-widget)) | 2026 | Nutzer markieren einen Bereich der Seite und melden Fehler mit annotierbarem Screenshot. Zustellung per signiertem Webhook. | React, TypeScript |
+| [**worktree-widget**](https://github.com/denis98/worktree-widget) | 2026 | macOS-Widget für Git-Worktrees: zeigt Anzahl, Speicherplatz und ungesicherte Arbeit und räumt Unbenutztes sicher auf. | Swift, WidgetKit |
+| [**LawRetriever**](https://github.com/denis98/LawRetriever) | 2025 | RAG-Pipeline für deutsche Gesetze: XML-Import, Embeddings und Retriever für LangChain. | LangChain, ChromaDB |
+| [**LawMerger**](https://github.com/denis98/LawMerger) | 2025 | Arbeitet Änderungsgesetze automatisch in den Gesetzestext ein, mit Vorher-Nachher-Vergleich. Beitrag zum Munich Hacking Legal 2025. | LangGraph, Streamlit |
+| [**n8n-nodes-projectflow**](https://github.com/denis98/n8n-nodes-projectflow) | 2026 | n8n-Integration für ProjectFlow. | n8n |
+| [**cityParticipation**](https://github.com/denis98/cityParticipation) `veraltet` | 2022 | Bürgerbeteiligung digital gedacht. Beitrag zum hackaTUM 2022, Challenge der Stadt München. | PHP, Laravel |
 
 ## Kenntnisse
 
