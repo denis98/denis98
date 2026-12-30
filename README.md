@@ -16,10 +16,10 @@ Schlankes, selbst hostbares Projektmanagement für kleine agile Teams: Board, Ba
 
 <p>
 <img src="assets/projectflow-board.jpg" width="100%" alt="ProjectFlow: Board eines Projekts mit Aufgaben in Statusspalten (Demodaten)">
-<img src="assets/projectflow-planning.jpg" width="49%" alt="ProjectFlow: Sprintplanung mit laufendem Sprint und Aufgabenliste">
-<img src="assets/projectflow-analytics.jpg" width="49%" alt="ProjectFlow: Analysen mit gefährdeten Meilensteinen und Prognose">
-<img src="assets/projectflow-item-detail.jpg" width="49%" alt="ProjectFlow: Aufgabe mit Abhängigkeiten, Abschlusskriterien und Kommentaren">
-<img src="assets/projectflow-knowledge.jpg" width="49%" alt="ProjectFlow: Wiki-Seite im Bereich Wissen">
+<img src="assets/projectflow-planning.jpg" width="24%" alt="ProjectFlow: Sprintplanung mit laufendem Sprint und Aufgabenliste">
+<img src="assets/projectflow-analytics.jpg" width="24%" alt="ProjectFlow: Analysen mit gefährdeten Meilensteinen und Prognose">
+<img src="assets/projectflow-item-detail.jpg" width="24%" alt="ProjectFlow: Aufgabe mit Abhängigkeiten, Abschlusskriterien und Kommentaren">
+<img src="assets/projectflow-knowledge.jpg" width="24%" alt="ProjectFlow: Wiki-Seite im Bereich Wissen">
 </p>
 
 ### LawGraph (2026)
@@ -30,8 +30,8 @@ Liest Gesetze von gesetze-im-internet.de ein, rekonstruiert ihre Gliederung als 
 
 <p>
 <img src="assets/lawgraph.jpg" width="100%" alt="LawGraph: das Arbeitszeitgesetz als Gliederungsbaum mit Abschnitten, Paragraphen und Umgebungsgraph">
-<img src="assets/lawgraph-graph.jpg" width="49%" alt="LawGraph: 114 Gesetze und ihre Verweise untereinander als Graph">
-<img src="assets/lawgraph-auswertung.jpg" width="49%" alt="LawGraph: Auswertung der zentralen Normen nach PageRank und Verweisen">
+<img src="assets/lawgraph-graph.jpg" width="24%" alt="LawGraph: 114 Gesetze und ihre Verweise untereinander als Graph">
+<img src="assets/lawgraph-auswertung.jpg" width="24%" alt="LawGraph: Auswertung der zentralen Normen nach PageRank und Verweisen">
 </p>
 
 ### Lizenzlotse (2026)
@@ -42,8 +42,8 @@ Bewertet die Lizenzen aller npm-Abhängigkeiten im Kontext der tatsächlichen Nu
 
 <p>
 <img src="assets/lizenzlotse-uebersicht.jpg" width="100%" alt="Lizenzlotse: Ergebnis mit zwei Lizenzkonflikten (Demodaten)">
-<img src="assets/lizenzlotse-nutzung.jpg" width="49%" alt="Lizenzlotse: Auswahl, wie die Software genutzt wird">
-<img src="assets/lizenzlotse-pakete.jpg" width="49%" alt="Lizenzlotse: Paketliste mit Lizenz und Bewertung">
+<img src="assets/lizenzlotse-nutzung.jpg" width="24%" alt="Lizenzlotse: Auswahl, wie die Software genutzt wird">
+<img src="assets/lizenzlotse-pakete.jpg" width="24%" alt="Lizenzlotse: Paketliste mit Lizenz und Bewertung">
 </p>
 
 ### KI-Gutachtenlöser (2024–2025)
