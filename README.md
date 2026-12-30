@@ -2,7 +2,7 @@
 
 **Softwareentwickler für Legal Tech und KI.** Ich baue Software, die Gesetze liest, und Werkzeuge für kleine Teams, und betreibe sie selbst in Containern.
 
-Seit September 2025 bin ich Consultant Data & AI bei der bpc GmbH und entwickle dort Compliance-Tools, vom Frontend bis zur Datenbank. Mein Maßstab: Software, die man ohne Handbuch versteht.
+Master of Science (TUM). Seit September 2025 bin ich Consultant Data & AI bei der bpc GmbH und entwickle dort Compliance-Tools, vom Frontend bis zur Datenbank. Mein Maßstab: Software, die man ohne Handbuch versteht.
 
 [LinkedIn](https://www.linkedin.com/in/denis-graipel/) · [npm](https://www.npmjs.com/~denis98) · [E-Mail](mailto:denis@graipel.de)
 
