@@ -46,6 +46,20 @@ Bewertet die Lizenzen aller npm-Abhängigkeiten im Kontext der tatsächlichen Nu
 <img src="assets/lizenzlotse-pakete.jpg" width="24%" alt="Lizenzlotse: Paketliste mit Lizenz und Bewertung">
 </p>
 
+### KONTOR (2026)
+
+Wirtschaftssimulation in Anlehnung an die Anno-Spielserie: Süddeutschland um 1847, vom Dorf bis zur Stadt mit Dom, Schloss und Weltausstellung. Mit 70 Waren in verzweigten Produktionsketten, 3D-Grafik und Spielständen, die im Browser erhalten bleiben.
+
+`TypeScript` `three.js` `React`
+
+<p>
+<img src="assets/kontor-stadt.jpg" width="100%" alt="KONTOR: Stadt mit Weltausstellung, Schloss und Märkten in 3D">
+<img src="assets/kontor-dorf.jpg" width="24%" alt="KONTOR: junger Ort am Fluss mit Bauleiste">
+<img src="assets/kontor-dom.jpg" width="24%" alt="KONTOR: große Stadt mit Dom und Theater">
+<img src="assets/kontor-warenkette.jpg" width="24%" alt="KONTOR: Produktionskette für Möbel vom Holzfäller bis zu den Bewohnern">
+<img src="assets/kontor-reichskarte.jpg" width="24%" alt="KONTOR: Reichskarte mit eigenen Orten und Handelshäusern">
+</p>
+
 ### KI-Gutachtenlöser (2024–2025)
 
 LangGraph-Agent, der zivilrechtliche Fälle im Gutachtenstil löst, mit Evaluations-Framework, Run-Historie und LLM-as-a-Judge. Entstanden aus meiner Masterarbeit.
