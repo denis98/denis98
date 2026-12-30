@@ -54,14 +54,14 @@ LangGraph-Agent, der zivilrechtliche Fälle im Gutachtenstil löst, mit Evaluati
 
 ## Öffentliche Projekte
 
-| Projekt | Jahr | Worum es geht | Technik |
-| :-- | :-- | :-- | :-- |
-| [**feedback-widget**](https://github.com/denis98/feedback-widget) ([npm](https://www.npmjs.com/package/@denis98/feedback-widget)) | 2026 | Nutzer markieren einen Bereich der Seite und melden Fehler mit annotierbarem Screenshot. Zustellung per signiertem Webhook. | React, TypeScript |
-| [**worktree-widget**](https://github.com/denis98/worktree-widget) | 2026 | macOS-Widget für Git-Worktrees: zeigt Anzahl, Speicherplatz und ungesicherte Arbeit und räumt Unbenutztes sicher auf. | Swift, WidgetKit |
-| [**LawRetriever**](https://github.com/denis98/LawRetriever) | 2025 | RAG-Pipeline für deutsche Gesetze: XML-Import, Embeddings und Retriever für LangChain. | LangChain, ChromaDB |
-| [**LawMerger**](https://github.com/denis98/LawMerger) | 2025 | Arbeitet Änderungsgesetze automatisch in den Gesetzestext ein, mit Vorher-Nachher-Vergleich. Beitrag zum Munich Hacking Legal 2025. | LangGraph, Streamlit |
-| [**n8n-nodes-projectflow**](https://github.com/denis98/n8n-nodes-projectflow) | 2026 | n8n-Integration für ProjectFlow. | n8n |
-| [**cityParticipation**](https://github.com/denis98/cityParticipation) `veraltet` | 2022 | Bürgerbeteiligung digital gedacht. Beitrag zum hackaTUM 2022, Challenge der Stadt München. | PHP, Laravel |
+| Projekt | Worum es geht | Technik |
+| :-- | :-- | :-- |
+| [**feedback-widget**](https://github.com/denis98/feedback-widget) (2026) · [npm](https://www.npmjs.com/package/@denis98/feedback-widget) | Nutzer markieren einen Bereich der Seite und melden Fehler mit annotierbarem Screenshot. Zustellung per signiertem Webhook. | React, TypeScript |
+| [**worktree-widget**](https://github.com/denis98/worktree-widget) (2026) | macOS-Widget für Git-Worktrees: zeigt Anzahl, Speicherplatz und ungesicherte Arbeit und räumt Unbenutztes sicher auf. | Swift, WidgetKit |
+| [**LawRetriever**](https://github.com/denis98/LawRetriever) (2025) | RAG-Pipeline für deutsche Gesetze: XML-Import, Embeddings und Retriever für LangChain. | LangChain, ChromaDB |
+| [**LawMerger**](https://github.com/denis98/LawMerger) (2025) | Arbeitet Änderungsgesetze automatisch in den Gesetzestext ein, mit Vorher-Nachher-Vergleich. Beitrag zum Munich Hacking Legal 2025. | LangGraph, Streamlit |
+| [**n8n-nodes-projectflow**](https://github.com/denis98/n8n-nodes-projectflow) (2026) | n8n-Integration für ProjectFlow. | n8n |
+| [**cityParticipation**](https://github.com/denis98/cityParticipation) (2022) `veraltet` | Bürgerbeteiligung digital gedacht. Beitrag zum hackaTUM 2022, Challenge der Stadt München. | PHP, Laravel |
 
 ## Kenntnisse
 
