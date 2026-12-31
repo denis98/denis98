@@ -17,7 +17,7 @@ Lean, self-hostable project management for small agile teams: board, backlog, wi
 `React` `Express` `MongoDB` `Docker`
 
 <p>
-<img src="assets/projectflow-board.en.jpg" width="100%" alt="ProjectFlow: project board with tasks in status columns (demo data)">
+<a href="https://denis98.github.io/denis98/en.html"><img src="assets/projectflow-video.en.jpg" width="100%" alt="ProjectFlow: watch the demo video, 1 minute 20. The still shows the board with tasks in status columns (demo data)"></a>
 <img src="assets/projectflow-planning.en.jpg" width="24%" alt="ProjectFlow: sprint planning with the current sprint and the task list">
 <img src="assets/projectflow-analytics.en.jpg" width="24%" alt="ProjectFlow: analytics with milestones at risk and a forecast">
 <img src="assets/projectflow-item-detail.en.jpg" width="24%" alt="ProjectFlow: task with dependencies, done criteria and comments">

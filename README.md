@@ -17,7 +17,7 @@ Schlankes, selbst hostbares Projektmanagement für kleine agile Teams: Board, Ba
 `React` `Express` `MongoDB` `Docker`
 
 <p>
-<img src="assets/projectflow-board.jpg" width="100%" alt="ProjectFlow: Board eines Projekts mit Aufgaben in Statusspalten (Demodaten)">
+<a href="https://denis98.github.io/denis98/"><img src="assets/projectflow-video.de.jpg" width="100%" alt="ProjectFlow: Demo-Video ansehen, 1 Minute 20. Startbild ist das Board mit Aufgaben in Statusspalten (Demodaten)"></a>
 <img src="assets/projectflow-planning.jpg" width="24%" alt="ProjectFlow: Sprintplanung mit laufendem Sprint und Aufgabenliste">
 <img src="assets/projectflow-analytics.jpg" width="24%" alt="ProjectFlow: Analysen mit gefährdeten Meilensteinen und Prognose">
 <img src="assets/projectflow-item-detail.jpg" width="24%" alt="ProjectFlow: Aufgabe mit Abhängigkeiten, Abschlusskriterien und Kommentaren">
