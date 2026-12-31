@@ -17,8 +17,6 @@ Am weitesten ist der Ablauf bei ProjectFlow:
 - **Kein Merge ohne Prüfung:** Typprüfung, Linting, Unit- und End-to-End-Tests müssen für den letzten Commit grün sein.
 - **Regeln im Repo:** Konventionen und bekannte Fallen stehen in der `CLAUDE.md`, die jeder Agent zu Beginn liest.
 
-Seit Februar 2026 sind in ProjectFlow über 1.100 Pull Requests und mehr als 1.400 Testdateien zusammengekommen. Rund zwei Drittel der Commits nennen Claude als Co-Autor.
-
 ## Private Projekte
 
 ### ProjectFlow (2026)

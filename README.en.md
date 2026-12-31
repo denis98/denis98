@@ -17,8 +17,6 @@ The workflow is most advanced in ProjectFlow:
 - **No merge without checks:** Type checks, linting, unit tests and end-to-end tests must pass for the latest commit.
 - **Rules in the repo:** Conventions and known pitfalls live in `CLAUDE.md`, which every agent reads first.
 
-Since February 2026, ProjectFlow has accumulated more than 1,100 pull requests and over 1,400 test files. About two thirds of the commits name Claude as co-author.
-
 ## Private projects
 
 ### ProjectFlow (2026)
