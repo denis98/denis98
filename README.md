@@ -24,6 +24,8 @@ Schlankes, selbst hostbares Projektmanagement für kleine agile Teams: Board, Ba
 <img src="assets/projectflow-knowledge.jpg" width="24%" alt="ProjectFlow: Wiki-Seite im Bereich Wissen">
 </p>
 
+Das Demo-Video nimmt eine eigene Pipeline automatisch auf: Playwright spielt die Szenen in der echten App durch und filmt sie, Revideo schneidet daraus das fertige Video, auf Deutsch und Englisch. Ändert sich die Oberfläche, nimmt das Skript es neu auf.
+
 ### LawGraph (2026)
 
 Liest Gesetze von gesetze-im-internet.de ein, rekonstruiert ihre Gliederung als Baum und macht sie durchsuchbar, mit LLM-gestützter Erkennung von Verweisen.

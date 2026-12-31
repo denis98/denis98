@@ -24,6 +24,8 @@ Lean, self-hostable project management for small agile teams: board, backlog, wi
 <img src="assets/projectflow-knowledge.en.jpg" width="24%" alt="ProjectFlow: wiki page in the knowledge area">
 </p>
 
+The demo video is recorded automatically by a pipeline I built: Playwright plays the scenes in the real app and films them, and Revideo cuts the finished video, in German and English. When the interface changes, the script records it again.
+
 ### LawGraph (2026)
 
 Imports German laws from gesetze-im-internet.de, reconstructs their structure as a tree and makes them searchable, with LLM-assisted detection of cross-references.
