@@ -2,7 +2,7 @@
 
 [Deutsch](https://github.com/denis98) · **English**
 
-**Software developer for legal tech and AI.** I build software that reads laws and tools for small teams, and I run them myself in containers.
+**Software developer for legal tech and AI.** I build software that reads laws, plus tools for small teams, and I run it all myself in containers.
 
 Master of Science (TUM). Since September 2025 I have been a Consultant Data & AI at bpc GmbH, where I develop compliance tools, from the frontend to the database. My benchmark: software people understand without a manual.
 
