@@ -1,5 +1,7 @@
 # Denis Graipel
 
+**Deutsch** · [English](README.en.md)
+
 **Softwareentwickler für Legal Tech und KI.** Ich baue Software, die Gesetze liest, und Werkzeuge für kleine Teams, und betreibe sie selbst in Containern.
 
 Master of Science (TUM). Seit September 2025 bin ich Consultant Data & AI bei der bpc GmbH und entwickle dort Compliance-Tools, vom Frontend bis zur Datenbank. Mein Maßstab: Software, die man ohne Handbuch versteht.
