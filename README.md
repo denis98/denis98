@@ -66,6 +66,22 @@ LangGraph-Agent, der zivilrechtliche Fälle im Gutachtenstil löst, mit Evaluati
 
 `LangGraph` `Python`
 
+### Lern-Umgebungen (2026)
+
+Drei Web-Apps zum Üben: Maschinelles Lernen, Neuronale Netze und Statistik, zusammen 96 Kapitel mit 665 Aufgaben. Man schreibt echten Code im Browser und bekommt sofort Rückmeldung, dazu gibt es gezeichnete Rechenwege, Zieh-Übungen und Quizfragen.
+
+`Python` `PyTorch` `Tornado` `Jupyter` `JavaScript`
+
+<p>
+<img src="assets/lernen-code.jpg" width="100%" alt="Lern-Umgebung Neuronale Netze: gelöste Programmieraufgabe zur Attention mit Prüfergebnis (Demodaten)">
+<img src="assets/lernen-start.jpg" width="24%" alt="Lern-Umgebung: Startseite mit Fortschritt und Kapiteln">
+<img src="assets/lernen-thema.jpg" width="24%" alt="Lern-Umgebung: Einführung in Attention mit Schaubildern">
+<img src="assets/lernen-rechenweg.jpg" width="24%" alt="Lern-Umgebung: Rechenweg Schritt für Schritt">
+<img src="assets/lernen-ueben.jpg" width="24%" alt="Lern-Umgebung: Rechenschritte in die richtige Reihenfolge ziehen">
+</p>
+
+<sub>Bilder aus „Neuronale Netze“, die beiden anderen sind gleich aufgebaut.</sub>
+
 ## Öffentliche Projekte
 
 | Projekt | Worum es geht | Technik |
