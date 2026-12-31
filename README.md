@@ -2,11 +2,22 @@
 
 **Deutsch** · [English](README.en.md)
 
-**Softwareentwickler für Legal Tech und KI.** Ich baue Software, die Gesetze liest, und Werkzeuge für kleine Teams, und betreibe sie selbst in Containern.
+**Ich entwickle Softwareprodukte, von der Idee bis zum Betrieb.** Dazu gehören ein Projektmanagement-Tool für kleine Teams, eine Suche für Gesetze, ein Lizenz-Check für Entwickler und eine 3D-Wirtschaftssimulation. Mein Maßstab: Software, die man ohne Handbuch versteht.
 
-Master of Science (TUM). Seit September 2025 bin ich Consultant Data & AI bei der bpc GmbH und entwickle dort Compliance-Tools, vom Frontend bis zur Datenbank. Mein Maßstab: Software, die man ohne Handbuch versteht.
+An der TUM habe ich Information Systems studiert (Master of Science), also die Verbindung von Organisation und Software. Dieses Wissen steckt in meinen Anwendungen, am stärksten in ProjectFlow. Beruflich entwickle ich als Consultant Data & AI bei der bpc GmbH Compliance-Tools.
 
 [LinkedIn](https://www.linkedin.com/in/denis-graipel/) · [npm](https://www.npmjs.com/~denis98) · [E-Mail](mailto:denis@graipel.de)
+
+## So arbeite ich mit Claude Code
+
+Am weitesten ist der Ablauf bei ProjectFlow:
+
+- **Klare Aufträge:** Agenten holen sich ihre Tickets über meinen eigenen MCP-Server. Jedes Ticket gehört genau einem Agenten, so arbeiten mehrere gleichzeitig in getrennten Git-Worktrees.
+- **Entscheidungen bleiben bei mir:** Offene Produktfragen stellt der Agent am Ticket, bevor er baut.
+- **Kein Merge ohne Prüfung:** Typprüfung, Linting, Unit- und End-to-End-Tests müssen für den letzten Commit grün sein.
+- **Regeln im Repo:** Konventionen und bekannte Fallen stehen in der `CLAUDE.md`, die jeder Agent zu Beginn liest.
+
+Seit Februar 2026 sind in ProjectFlow über 1.100 Pull Requests und mehr als 1.400 Testdateien zusammengekommen. Rund zwei Drittel der Commits nennen Claude als Co-Autor.
 
 ## Private Projekte
 
